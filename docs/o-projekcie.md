@@ -9,10 +9,10 @@ Distrust to zbiór zasad myślenia o bezpieczeństwie cyfrowym. Manifest, nie po
 
 ## Czym nie jest
 
-*   **Nie jest poradnikiem.** Konkretne instrukcje znajdziesz na [eteryu.space](https://eteryu.space).
+*   **Nie jest poradnikiem.** Konkretne instrukcje i wdrożenia znajdziesz na moim blogu.
 *   **Nie jest katalogiem narzędzi.** Nie poleca aplikacji ani usług.
 *   **Nie jest blogiem.** Nie ma dat, nie ma kategorii, nie ma komentarzy. Zasady są ponadczasowe — albo powinny być.
-*   **Nie jest miejscem na threat modeling.** Metodologia i procedury są domeną [eteryu.space](https://eteryu.space).
+*   **Nie jest miejscem na threat modeling.** Metodologia i procedury wymagają szerszego kontekstu i osobnych analiz.
 
 ## Skąd pomysł
 
@@ -22,9 +22,9 @@ Distrust nie mówi, czego używać. Mówi, jak myśleć o zaufaniu, żeby decyzj
 
 ## Kto to prowadzi
 
-Eteryu. Piszę o prywatności, bezpieczeństwie i cyfrowej suwerenności. Więcej poradników i materiałów na [eteryu.space](https://eteryu.space).
+Eteryu. Piszę o prywatności, bezpieczeństwie i cyfrowej suwerenności. Dłuższe materiały, poradniki i analizy publikuję na [eteryu.space](https://eteryu.space).
 
 ## Kontakt
 
-*   Mastodon: [@eteryu@infosec.exchange](https://infosec.exchange/@eteryu)
+*   Mastodon: [@Eteryu@101010.pl](https://101010.pl/@Eteryu)
 *   E-mail: [kontakt@distrust.pl](mailto:kontakt@distrust.pl)
